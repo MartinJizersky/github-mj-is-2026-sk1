@@ -1,0 +1,15 @@
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.GeneratedMSBuildEditorConfig.editorconfig
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.AssemblyInfoInputs.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.AssemblyInfo.cs
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.csproj.CoreCompileInputs.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.sourcelink.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/bin/Debug/net10.0/program005a-max-min
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/bin/Debug/net10.0/program005a-max-min.deps.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/bin/Debug/net10.0/program005a-max-min.runtimeconfig.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/bin/Debug/net10.0/program005a-max-min.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/bin/Debug/net10.0/program005a-max-min.pdb
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/refint/program005a-max-min.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.pdb
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/program005a-max-min.genruntimeconfig.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program005a-max-min/obj/Debug/net10.0/ref/program005a-max-min.dll

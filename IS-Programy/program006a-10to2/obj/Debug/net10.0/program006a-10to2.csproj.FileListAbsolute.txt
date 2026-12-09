@@ -1,0 +1,15 @@
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/bin/Debug/net10.0/program006a-10to2
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/bin/Debug/net10.0/program006a-10to2.deps.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/bin/Debug/net10.0/program006a-10to2.runtimeconfig.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/bin/Debug/net10.0/program006a-10to2.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/bin/Debug/net10.0/program006a-10to2.pdb
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.AssemblyInfoInputs.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.AssemblyInfo.cs
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.csproj.CoreCompileInputs.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.sourcelink.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/refint/program006a-10to2.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.pdb
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/program006a-10to2.genruntimeconfig.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program006a-10to2/obj/Debug/net10.0/ref/program006a-10to2.dll

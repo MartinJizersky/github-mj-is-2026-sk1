@@ -1,0 +1,15 @@
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.deps.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.runtimeconfig.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/bin/Debug/net10.0/program008a-bubble-sort.pdb
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.GeneratedMSBuildEditorConfig.editorconfig
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.AssemblyInfoInputs.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.AssemblyInfo.cs
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.csproj.CoreCompileInputs.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.sourcelink.json
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/refint/program008a-bubble-sort.dll
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.pdb
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/program008a-bubble-sort.genruntimeconfig.cache
+/Users/martinjizersky/Documents/Codes/IS2026/github-mj-is-2026-sk1/IS-Programy/program008a-bubble-sort/obj/Debug/net10.0/ref/program008a-bubble-sort.dll
